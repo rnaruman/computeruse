@@ -1,0 +1,6 @@
+mcp
+pyobjc-framework-Quartz
+pyobjc-framework-ApplicationServices
+pyobjc-framework-Vision
+pyobjc-framework-Cocoa
+pillow
